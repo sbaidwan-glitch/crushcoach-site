@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crush Coach: a task tracker with an AI coach in every task</title>
+<meta name="description" content="A task tracker with an AI coach built into every task, for the MuddSub mechanical team at Harvey Mudd College.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<link rel="preload" href="fonts/manrope-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Crush Coach</h1>
+    <p class="pitch">A task tracker with an AI coach built into every task, for the MuddSub mechanical team at Harvey Mudd College.</p>
+    <p><a class="btn" href="https://crush-coach-production.up.railway.app/">Open the live app</a></p>
+    <p class="note">Signed out, you see a read-only preview: real build progress, with task titles and owners hidden until a team member signs in.</p>
+  </div>
+</header>
+
+<main id="main">
+
+<section aria-labelledby="video-h">
+  <div class="wrap">
+    <h2 id="video-h">Watch it</h2>
+    <iframe class="video" src="https://www.youtube-nocookie.com/embed/Sk9gVsyyW1A" title="Crush Coach demo video" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </div>
+</section>
+
+<section aria-labelledby="problem-h">
+  <div class="wrap cols">
+    <h2 id="problem-h">The problem, and who has it</h2>
+    <div>
+      <p>MuddSub’s mechanical team is building a RoboSub vehicle named Crush. When I chose this project, the team’s task tracker listed 31 tasks, and 29 of them had no owner. Nobody opened it because it was tedious. When members got stuck they messaged me, a mechanical co-lead, and I missed the message or answered late.</p>
+      <p>The answers were hard to find, too. The team’s latest decisions often live only in CAD or deep in long notebooks, and nothing records their status.</p>
+
+      <h3>The latch</h3>
+      <p>While working on Crush’s lid, I found that its latches were not the ones used on Alfie. To find out what we were using, I physically compared the lid’s latch holes with the side-panel CAD, then unsuppressed parts in the assembly until the current latch appeared. Searching the Drive for “latch” gave one readable result: a 2023 drawing from Alfie.</p>
+
+      <h3>What I heard</h3>
+      <p>I talked to a new MuddSub member, a MuddSub lead and a former member of another tech club.</p>
+      <ul>
+        <li>The new member got stuck on a process router and waited until the next meeting. Not understanding what a task entails is what stops them claiming one.</li>
+        <li>The lead said members mostly ask whether a document exists, not how to do something. Drive search needs exact keywords and returns a mix of files.</li>
+        <li>The former member’s old club had documents without design rationale. Their worry is small details being lost when leads graduate.</li>
+      </ul>
+      <p>All three wanted a way to ask questions of the Drive. Two of the three did not want points.</p>
+      <p><mark>[ASK ME: quotes you have permission to publish, without names]</mark></p>
+
+      <h3>Point of view</h3>
+      <p><mark>[ASK ME: your point-of-view statement]</mark></p>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="works-h">
+  <div class="wrap">
+    <h2 id="works-h">How it works</h2>
+    <ol class="steps">
+      <li>
+        <h3>Claim a task</h3>
+        <p>Home answers one question: what should I do next? It shows your active task, the tasks nobody has claimed, and Crush’s build progress by subsystem.</p>
+      </li>
+      <li>
+        <h3>Ask the coach</h3>
+        <p>Every task has a coach that answers from the team’s own Google Drive and links its sources. When sources conflict, it leads with the answer that is likely current.</p>
+      </li>
+      <li>
+        <h3>Plan the next step</h3>
+        <p>One button turns the latest answer into a short plan: what was found, what is missing and what to do now. That last line becomes the next step on Home.</p>
+      </li>
+      <li>
+        <h3>Move it through its stages</h3>
+        <p>Stages fit the type of task. Members move their own tasks, and may notify a lead if they want one to look. Nothing waits on a lead.</p>
+      </li>
+      <li>
+        <h3>Write down what you did, and why</h3>
+        <p>Notebook entries start as private drafts. Publishing one appends it to the team’s Crush document, and nothing already there is edited.</p>
+      </li>
+      <li>
+        <h3>Settle the answer</h3>
+        <p>When sources disagree or say nothing, a member can ask a lead to settle it. The lead’s answer goes in the Record with the reason and what it replaces.</p>
+      </li>
+    </ol>
+    <figure class="shots">
+          <a href="images/home.png"><img src="images/home.png" width="1280" height="1077" loading="lazy" alt="Home: build progress by subsystem, an active task with its stages and next step, and three tasks to claim."></a>
+          <figcaption>Home, with sample data.</figcaption>
+        </figure>
+    <figure class="shots two">
+          <a href="images/coach-plan.png"><img src="images/coach-plan.png" width="1280" height="1401" loading="lazy" alt="A task page where the coach’s plan lists what was found, what is missing and what to do now, with a linked source."></a>
+          <a href="images/notebook.png"><img src="images/notebook.png" width="1280" height="1500" loading="lazy" alt="The Notebook: today’s entry with photos, what was done and why, beside earlier drafts and published entries."></a>
+          <figcaption>A coach plan and the Notebook, with sample data. Both were taken before the Polar redesign, when a lead review still held a task at some stages.</figcaption>
+        </figure>
+  </div>
+</section>
+
+<section aria-labelledby="process-h">
+  <div class="wrap">
+    <h2 id="process-h">How it got here</h2>
+    <ol class="log">
+      <li>
+        <p class="date"><time datetime="2026-10-28">28 Oct 2026</time></p>
+        <div><h3>Choosing the problem</h3>
+        <p>I compared a Makerspace map with a MuddSub coach. The map worked without a language model. The coach needed one, for coaching and for digging through Drive documents, so I chose the coach.</p></div>
+      </li>
+      <li>
+        <p class="date"><time datetime="2026-11-03">3 Nov 2026</time></p>
+        <div><h3>Interviews cut the game</h3>
+        <p>My first concept screens had quests and XP. Points don’t represent what someone did, so I cut them, kept build progress, and moved the center of the product to finding answers in the Drive.</p>
+        <figure class="shots two phone">
+          <a href="images/concept-quest-board.png"><img src="images/concept-quest-board.png" width="512" height="1102" loading="lazy" alt="Quest Board concept: tasks shown as quests with XP and a level."></a>
+          <a href="images/concept-build-the-sub.png"><img src="images/concept-build-the-sub.png" width="516" height="1108" loading="lazy" alt="Build the Sub concept: percent built by subsystem, a confirmed latch decision and a conflict found in Drive."></a>
+          <figcaption>The concept screens I showed in the interviews: Quest Board and Build the Sub.</figcaption>
+        </figure></div>
+      </li>
+      <li>
+        <p class="date"><time datetime="2026-11-08">8 Nov 2026</time></p>
+        <div><h3>Passing tests, broken app</h3>
+        <p>Drive search and Google sign-in both passed their mocked tests. Drive search then failed on a real call, and sign-in would have broken once deployed. I started running one real call before every merge.</p></div>
+      </li>
+      <li>
+        <p class="date"><time datetime="2026-11-09">9 Nov 2026</time></p>
+        <div><h3>Presenting the prototype</h3>
+        <p>The most valuable thing was organizing the legacy mess: what was decided, why, and which documents are stale. When documents disagree, people wanted a suggested answer for a lead to confirm, not a list.</p></div>
+      </li>
+      <li>
+        <p class="date"><time datetime="2026-11-11">11 Nov 2026</time></p>
+        <div><h3>A slow chatbot, measured</h3>
+        <p>The coach took 20–50 seconds and pointed at single files. Before rebuilding it I wrote an evaluation from questions members really ask. The old coach passed 3, partly passed 2 and failed 11, with a median of 21.5 s. Not all 11 fails were the coach’s: 4 were provider errors and 1 was my test wording.</p>
+        <p>So I changed the architecture: read the whole Drive once into our own database and answer from that. Indexing covered 47,831 files.</p>
+        <figure class="shots two">
+          <a href="images/home-2026-11-11.png"><img src="images/home-2026-11-11.png" width="1600" height="907" loading="lazy" alt="Dark home page with one heading and one button, Open the task board."></a>
+          <a href="images/home-2026-11-15.png"><img src="images/home-2026-11-15.png" width="1600" height="907" loading="lazy" alt="Home page with four panels: your task, pick up a task, build progress and a labeled render of Crush."></a>
+          <figcaption>Home before the redesign, 11 Nov, and after it, 15 Nov.</figcaption>
+        </figure></div>
+      </li>
+      <li>
+        <p class="date"><time datetime="2026-11-23">23 Nov 2026</time></p>
+        <div><h3>Design review</h3>
+        <p>Three classmates each tried the app on their own device with no help from me. All three finished the main task and said it was smooth. Individual reviewers found Home repetitive, All tasks a little overwhelming, and Record versus Notebook confusing at first. One thought that a lead review on every task might slow people down. Nobody tested whether the coach’s answers are right.</p>
+        <figure class="shots three">
+          <a href="images/design-review-worksheet-1.png"><img src="images/design-review-worksheet-1.png" width="1324" height="1817" loading="lazy" alt="Handwritten design review worksheet 1 of 3, reviewer’s name blacked out."></a>
+          <a href="images/design-review-worksheet-2.png"><img src="images/design-review-worksheet-2.png" width="1324" height="1691" loading="lazy" alt="Handwritten design review worksheet 2 of 3, reviewer’s name blacked out."></a>
+          <a href="images/design-review-worksheet-3.png"><img src="images/design-review-worksheet-3.png" width="1324" height="1685" loading="lazy" alt="Handwritten design review worksheet 3 of 3, reviewer’s name blacked out."></a>
+          <figcaption>The three review worksheets, reviewers’ names covered.</figcaption>
+        </figure></div>
+      </li>
+      <li>
+        <p class="date"><time datetime="2026-11-26">26 Nov 2026</time></p>
+        <div><h3>From prototype to team tool</h3>
+        <p>Since 11 November I had added a redesigned Home, steps that fit each task type, an Inbox for leads, the Record, the Timeline, the work log and a cheaper coach.</p>
+        <figure class="shots">
+          <a href="images/home-2026-11-26.png"><img src="images/home-2026-11-26.png" width="1600" height="918" loading="lazy" alt="Home page with tinted panels, a task with its stages, and an Inbox in the menu."></a>
+          <figcaption>Home on 26 Nov.</figcaption>
+        </figure></div>
+      </li>
+      <li>
+        <p class="date">Now</p>
+        <div><h3>A new look, Polar</h3>
+        <p>Polar replaced the earlier Drafting design. <mark>[ASK ME: date, why you changed it, and what you built in response to the design review]</mark></p></div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section aria-labelledby="built-h">
+  <div class="wrap cols">
+    <h2 id="built-h">How it’s built</h2>
+    <div>
+      <dl>
+        <dt>App</dt><dd>FastAPI with a Postgres database, in a Docker container on Railway. Alembic migrations handle every model change.</dd>
+        <dt>Sign-in</dt><dd>Google sign-in, limited to an allowlist.</dd>
+        <dt>Drive index</dt><dd>A read-only copy of the team Drive in Postgres, refreshed by a job designed to run every 30 minutes. Obsolete folders and old seasons rank lower.</dd>
+        <dt>Coach</dt><dd>One streamed model call over results from that index, plus team facts such as the current season. The model runs only when someone presses a button, never on page load.</dd>
+        <dt>Write-back</dt><dd>Published entries and recorded answers are appended to one Google Doc. Each is written once and can be retried if Google fails.</dd>
+        <dt>Checks</dt><dd>Ruff and pytest run on every push and pull request. <code>make eval</code> is run before and after any coach change. A test fails if listed text and background colors drop below 4.5:1 contrast.</dd>
+      </dl>
+
+      <h3>Choosing a model</h3>
+      <p>Before rebuilding the coach I set targets: at least 11 of 15 questions passing, a median under 6 s, and under $0.01 per question. These are the results on 17 questions.</p>
+      <div class="scroll" tabindex="0" role="region" aria-label="Model results">
+        <table>
+          <thead><tr><th scope="col">Model</th><th scope="col">Pass</th><th scope="col">Partial</th><th scope="col">Fail</th><th scope="col">Median</th><th scope="col">Cost each</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Sonnet</th><td>12</td><td>3</td><td>2</td><td>6.9 s</td><td>$0.0361</td></tr>
+            <tr><th scope="row">Haiku</th><td>10</td><td>4</td><td>3</td><td>3.7 s</td><td>$0.0074</td></tr>
+            <tr><th scope="row">Gemini Flash-Lite</th><td>10</td><td>4</td><td>3</td><td>1.6 s</td><td>$0.0023</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Sonnet misses the speed and cost targets. I kept it as the default for now.</p>
+
+      <h3>Working with AI</h3>
+      <p>I ran two Conductor workspaces at a time, one agent building while I reviewed the other’s pull request. Claude’s review of my first pull request raised the idea of migrations; I had an agent do it as its own pull request. A rule in the repo’s CLAUDE.md now means a later model change can’t skip the migration. I also dropped a <code>/ship</code> skill I wrote, because it added time without catching anything the tests and the eval don’t.</p>
+    </div>
+  </div>
+</section>
+
+<section aria-labelledby="about-h">
+  <div class="wrap cols">
+    <h2 id="about-h">About me</h2>
+    <div>
+      <p>I’m Samara Baidwan, Makerspace head steward and MuddSub mechanical co-lead. I made Crush Coach for E190BO AI-Amplified Prototyping, Fall 2026.</p>
+      <p><mark>[ASK ME: anything else for this section, such as a short bio, a photo or a link]</mark></p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap"><p>Samara Baidwan · E190BO AI-Amplified Prototyping, Fall 2026</p></div></footer>
+</body>
+</html>
