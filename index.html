@@ -18,7 +18,7 @@
     <h1>Crush Coach</h1>
     <p class="pitch">A task tracker with an AI coach built into every task, for the MuddSub mechanical team at Harvey Mudd College.</p>
     <p><a class="btn" href="https://crush-coach-production.up.railway.app/">Open the live app</a></p>
-    <p class="note">Signed out, you see a read-only preview: real build progress, with task titles and owners hidden until a team member signs in.</p>
+    <p class="note">Signed out, you see a read-only preview: the count of available tasks and a few blurred, made-up task titles. A team member signs in to see the real thing.</p>
   </div>
 </header>
 
@@ -67,7 +67,7 @@
     <ol class="steps">
       <li>
         <h3>Claim a task</h3>
-        <p>Home answers one question: what should I do next? It shows your active task, the tasks nobody has claimed, and Crush’s build progress by subsystem.</p>
+        <p>Home answers one question: what should I do next? It shows three numbers, the tasks available to claim, and one button to start or continue a task. Build progress by subsystem has its own Build tab.</p>
       </li>
       <li>
         <h3>Ask the coach</h3>
@@ -75,29 +75,34 @@
       </li>
       <li>
         <h3>Plan the next step</h3>
-        <p>One button turns the latest answer into a short plan: what was found, what is missing and what to do now. That last line becomes the next step on Home.</p>
+        <p>One button turns the latest answer into a short plan: what was found, what is missing and what to do now.</p>
       </li>
       <li>
         <h3>Move it through its stages</h3>
-        <p>Stages fit the type of task. Members move their own tasks, and may notify a lead if they want one to look. Nothing waits on a lead.</p>
+        <p>Members move their own tasks through every stage, and may notify a lead to look. A lead can send a task back with a reason. Nothing waits on a lead.</p>
       </li>
       <li>
         <h3>Write down what you did, and why</h3>
-        <p>Notebook entries start as private drafts. Publishing one appends it to the team’s Crush document, and nothing already there is edited.</p>
+        <p>Notebook entries start as private drafts. Publishing one appends it to the team’s Crush document, and nothing already there is edited. An optional button looks in the Drive and the reference books for specs the entry needs, each with a source.</p>
       </li>
       <li>
         <h3>Settle the answer</h3>
-        <p>When sources disagree or say nothing, a member can ask a lead to settle it. The lead’s answer goes in the Record with the reason and what it replaces.</p>
+        <p>When sources disagree or say nothing, a member can ask a lead to settle it. The lead’s answer goes in the Team record with the reason and what it replaces.</p>
       </li>
     </ol>
-    <figure class="shots">
-          <a href="images/home.png"><img src="images/home.png" width="1280" height="1077" loading="lazy" alt="Home: build progress by subsystem, an active task with its stages and next step, and three tasks to claim."></a>
-          <figcaption>Home, with sample data.</figcaption>
+    <figure class="shots two">
+          <a href="images/home-light.png"><img src="images/home-light.png" width="1600" height="913" loading="lazy" alt="Home in the light theme: counts of notes this week, tasks in review and available tasks, above a list of tasks to claim."></a>
+          <a href="images/home-dark.png"><img src="images/home-dark.png" width="1600" height="909" loading="lazy" alt="The same Home page in the dark theme."></a>
+          <figcaption>Home in Polar, light and dark. The Start task or Continue task button sits below the list and is not in these screenshots.</figcaption>
         </figure>
     <figure class="shots two">
-          <a href="images/coach-plan.png"><img src="images/coach-plan.png" width="1280" height="1401" loading="lazy" alt="A task page where the coach’s plan lists what was found, what is missing and what to do now, with a linked source."></a>
-          <a href="images/notebook.png"><img src="images/notebook.png" width="1280" height="1500" loading="lazy" alt="The Notebook: today’s entry with photos, what was done and why, beside earlier drafts and published entries."></a>
-          <figcaption>A coach plan and the Notebook, with sample data. Both were taken before the Polar redesign, when a lead review still held a task at some stages.</figcaption>
+          <a href="images/task-collapsed-dark.png"><img src="images/task-collapsed-dark.png" width="1600" height="870" loading="lazy" alt="A task page for M07, Finish welded top face and lid seal groove: the coach box on the left, and the task’s details, dependencies and open questions on the right."></a>
+          <a href="images/notebook-light.png"><img src="images/notebook-light.png" width="1600" height="869" loading="lazy" alt="The Notebook: today’s entry with a task picker, photos, what I did and why, and buttons to save a draft, publish to the Crush doc or notify a lead."></a>
+          <figcaption>A task with its coach, and the Notebook.</figcaption>
+        </figure>
+    <figure class="shots">
+          <a href="images/build-dark.png"><img src="images/build-dark.png" width="1600" height="870" loading="lazy" alt="Build: a labeled render of Crush beside build progress by subsystem, with enclosure, seals, thrusters and actuators."></a>
+          <figcaption>Build, with Crush’s progress by subsystem.</figcaption>
         </figure>
   </div>
 </section>
