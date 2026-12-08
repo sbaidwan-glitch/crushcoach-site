@@ -27,7 +27,7 @@
 <section aria-labelledby="video-h">
   <div class="wrap">
     <h2 id="video-h">Watch it</h2>
-    <iframe class="video" src="https://www.youtube-nocookie.com/embed/gKXKUhjWCl8" title="Crush Coach demo video" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <iframe class="video" src="https://www.youtube-nocookie.com/embed/BtKr7uzTcts" title="Crush Coach demo video" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
   </div>
 </section>
 
@@ -127,6 +127,11 @@
         </figure></div>
       </li>
       <li>
+        <p class="date"><time datetime="2026-11-07">7 Nov 2026</time></p>
+        <div><h3>Deploying, and switching to Alembic first</h3>
+        <p>I put the app on Railway with a Postgres database. Before deploying I replaced <code>create_all</code> with Alembic migrations, because <code>create_all</code> can’t change a table that already holds data. Claude’s review of my first pull request raised the idea, and I had an agent do it as its own pull request (#2). The first deploy said “Application failed to respond”: the app was running, and I had pointed the domain at the wrong port.</p></div>
+      </li>
+      <li>
         <p class="date"><time datetime="2026-11-08">8 Nov 2026</time></p>
         <div><h3>Passing tests, broken app</h3>
         <p>Drive search and Google sign-in both passed their mocked tests. Drive search then failed on a real call, and sign-in would have broken once deployed. I started running one real call before every merge.</p></div>
@@ -161,16 +166,26 @@
       <li>
         <p class="date"><time datetime="2026-11-26">26 Nov 2026</time></p>
         <div><h3>From prototype to team tool</h3>
-        <p>Since 11 November I had added a redesigned Home, steps that fit each task type, an Inbox for leads, the Record, the Timeline, the work log and a cheaper coach.</p>
+        <p>Since 11 November I had added a redesigned Home, steps that fit each task type, an Inbox for leads, the Record, the Timeline, the work log and a cheaper coach (about $0.044 down to $0.036 a question). Under the coach’s answers I added two buttons, Recommend and Plan my next steps, and a hook and a test (#47) that stop two pull requests from using the same migration number.</p>
         <figure class="shots">
           <a href="images/home-2026-11-26.png"><img src="images/home-2026-11-26.png" width="1600" height="918" loading="lazy" alt="Home page with tinted panels, a task with its stages, and an Inbox in the menu."></a>
           <figcaption>Home on 26 Nov.</figcaption>
         </figure></div>
       </li>
       <li>
-        <p class="date">Now</p>
+        <p class="date"><time datetime="2026-11-27">27 Nov 2026</time></p>
         <div><h3>A new look, Polar</h3>
         <p>Polar replaced the earlier Drafting design. A friend who looked at the previous design called it boring, and its dark theme gave me headaches in long sessions, so I wanted a proper light theme as well. I tried three palettes and built a mock of the one I liked, then chose Polar: navy, pale blue-grey and a single orange accent, in matching light and dark. I also removed decorative elements such as bubbles and screws that made Home busier without helping anyone.</p></div>
+      </li>
+      <li>
+        <p class="date"><time datetime="2026-12-01">1 Dec 2026</time></p>
+        <div><h3>Measured again</h3>
+        <p>I ran <code>make eval</code> on the rebuilt coach. Of 17 questions it passed 14, partly passed 2 and failed 1, with a median of 8.8 s and about $0.037 a question. The old coach had passed 3 of 16 with a median of 21.5 s. The run stopped at its $0.60 budget after 17 of the 22 questions. The coach still misses my targets for speed (under 6 s) and cost (under $0.01), but it answers far more questions correctly.</p></div>
+      </li>
+      <li>
+        <p class="date"><time datetime="2026-12-06">6 Dec 2026</time></p>
+        <div><h3>Leads are not gates, and fewer things on screen</h3>
+        <p>Moving a task to its next stage no longer waits for a lead. Instead a member can notify a lead from the Notebook, with an optional message (#50, #51). I then calmed the app down: Home is now three numbers, a list of available tasks and one button, build progress has its own Build tab (#53), the task page folds away everything except the coach (#54), and the Notebook switches between Today and Earlier entries and links to the Crush document (#55).</p></div>
       </li>
     </ol>
   </div>
